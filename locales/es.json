@@ -1,0 +1,447 @@
+{
+  "code": "es",
+  "name": "Español",
+  "ui": {
+    "home": "Resumen",
+    "privacy": "Política de privacidad",
+    "terms": "Condiciones de uso",
+    "support": "Soporte",
+    "contents": "En esta página",
+    "skip": "Ir al contenido",
+    "updated": "Última actualización",
+    "effective": "En vigor desde",
+    "provider": "Desarrollador",
+    "contact": "Contacto",
+    "appleEula": "EULA estándar de Apple",
+    "applePrivacy": "Política de privacidad de Apple",
+    "privacyIntro": "Zhifou no tiene cuentas, ni analítica, ni publicidad. Lo que creas se queda en tus dispositivos. Esta política explica con exactitud qué hace la app con la información y los pocos casos en que algo sale de tu iPhone porque tú lo pediste.",
+    "termsIntro": "Las reglas para usar Zhifou: una app gratuita para la reflexión y el entretenimiento. Las lecturas no son predicciones ni asesoramiento profesional, y tú decides sobre tus datos y sobre cualquier proveedor de IA que elijas.",
+    "supportIntro": "¿Preguntas, problemas, ideas o una traducción que no suena bien? Escribe directamente al desarrollador. Cada mensaje lo lee una persona.",
+    "emailUs": "Escribir al desarrollador",
+    "copy": "Copiar dirección",
+    "copied": "Copiado",
+    "reply": "Normalmente respondemos en dos días hábiles",
+    "faq": "Preguntas frecuentes",
+    "read": "Leer",
+    "backToTop": "Volver arriba",
+    "languageNote": "Las traducciones se ofrecen por comodidad; si hay diferencias, prevalece la versión en inglés salvo que la ley local disponga otra cosa.",
+    "integrity": "Estas páginas se publican desde un repositorio público que solo el desarrollador puede modificar; cada revisión queda visible en su historial.",
+    "history": "Historial de cambios",
+    "copyright": "Yusen Wang. Todos los derechos reservados.",
+    "tagline": "Tarot, I Ching y las estrellas, en calma en tu iPhone.",
+    "appStore": "Gratis en el App Store",
+    "heroEyebrow": "Zhifou para iPhone y iPad",
+    "heroTitle": "Lee el día.\nConócete.",
+    "heroLede": "Tarot, el I Ching, horóscopos calculados a partir del cielo real y un calendario lunar, en una sola app serena y cuidada al detalle. Gratis, privada y totalmente utilizable sin conexión.",
+    "heroFacts": ["Gratis, sin compras dentro de la app", "Sin cuenta, sin anuncios, sin rastreo", "Funciona sin conexión"],
+    "ctaTour": "Descubre la app",
+    "ctaPrivacy": "Leer la Política de privacidad",
+    "ctaSupport": "Obtener ayuda",
+    "featuresTitle": "Cinco maneras de mirar un día.",
+    "featuresLede": "Cada tradición se presenta con cuidado: fuentes clásicas, astronomía real y textos claros, sin exageraciones ni miedo.",
+    "features": [
+      {
+        "id": "today",
+        "shot": "01-today",
+        "eyebrow": "Hoy",
+        "title": "Tu día, leído con calma.",
+        "body": "Abre Zhifou y encontrarás la carta del día, tu horóscopo y la fase y el signo de la Luna, reunidos en una breve perspectiva para el día que empieza.",
+        "points": ["Carta del día y perspectiva diaria", "Fase y signo de la Luna", "Widgets para la pantalla de inicio y la pantalla bloqueada"]
+      },
+      {
+        "id": "tarot",
+        "shot": "02-reading",
+        "eyebrow": "Tarot",
+        "title": "Pregúntale a las cartas.",
+        "body": "Elige una tirada, desde una sola carta hasta la Cruz Celta y el año por delante, baraja y voltea cada carta tú mismo. Cada posición se interpreta según tu pregunta.",
+        "points": ["Las 78 cartas con significados al derecho, invertidos, de amor y de trabajo", "Las ilustraciones originales de 1909 de Pamela Colman Smith", "Un diario privado de tus lecturas"]
+      },
+      {
+        "id": "iching",
+        "shot": "06-iching",
+        "eyebrow": "I Ching",
+        "title": "Consulta el Libro de los Cambios.",
+        "body": "Obtén un hexagrama con tres monedas, con las probabilidades tradicionales de los tallos de milenrama o con el método de la Flor del Ciruelo a partir del momento en que preguntas. Las líneas mutantes conducen al hexagrama resultante.",
+        "points": ["Los 64 hexagramas con dictamen, imagen y líneas", "Texto clásico basado en una edición de dominio público", "Tiradas guardadas a las que puedes volver"]
+      },
+      {
+        "id": "stars",
+        "shot": "11-chart",
+        "eyebrow": "Estrellas",
+        "title": "Astrología desde el cielo real.",
+        "body": "Las posiciones de los planetas se calculan en tu dispositivo con modelos astronómicos consolidados, no se consultan en una tabla. Introduce la hora y el lugar de nacimiento para obtener una carta natal completa.",
+        "points": ["Horóscopos diarios, semanales y mensuales para los doce signos", "Carta natal con casas y aspectos", "Tránsitos, progresiones, arco solar y revolución solar"]
+      },
+      {
+        "id": "calendar",
+        "shot": "05-calendar",
+        "eyebrow": "Calendario",
+        "title": "Un calendario con la Luna dentro.",
+        "body": "Las fechas del calendario lunar chino, los 24 términos solares y las fiestas tradicionales conviven con las temporadas zodiacales, las retrogradaciones, las lunaciones y los eclipses, junto a tus propios planes y aniversarios.",
+        "points": ["Calendario lunar, términos solares y fiestas", "Ingresos, estaciones y eclipses", "Vista opcional del calendario de tu iPhone, leído en el dispositivo"]
+      },
+      {
+        "id": "more",
+        "shot": "12-more",
+        "eyebrow": "Pequeños oráculos",
+        "title": "También para las decisiones pequeñas.",
+        "body": "Un Libro de las respuestas, dados con física simulada hasta d100, una moneda y una ruleta de decisiones para las preguntas que no necesitan una lectura completa. Agita el iPhone para lanzar.",
+        "points": ["Dados, moneda y ruleta con historial", "Libro de las respuestas", "Vibración sutil y agitar para lanzar"]
+      }
+    ],
+    "shotAlt": {
+      "01-today": "La pantalla Hoy con la carta del día, el horóscopo y la Luna",
+      "02-reading": "Una lectura de tarot con las cartas dispuestas en una tirada",
+      "06-iching": "Una tirada del I Ching con tres monedas y un hexagrama",
+      "11-chart": "Una carta natal con planetas, casas y aspectos",
+      "05-calendar": "El calendario con fechas lunares, eventos astrológicos y planes",
+      "12-more": "Dados, moneda y la ruleta de decisiones"
+    },
+    "aiTitle": "IA, solo si la quieres.",
+    "aiBody": "Cada lectura está completa sin IA, escrita con los propios textos sin conexión de Zhifou. Si deseas una interpretación conversacional, usa Apple Intelligence en tu dispositivo o conecta un proveedor de IA con tu propia clave de API. Nunca se envía nada sin tu permiso y nunca se envía nada al desarrollador.",
+    "aiPoints": [["Integrada", "Instantánea, privada y totalmente sin conexión."], ["Apple Intelligence", "Funciona en el dispositivo, en iPhone y iPad compatibles."], ["Tu proveedor", "Tu clave, tu elección, solo después de que lo permitas."]],
+    "pillarsTitle": "Privada por diseño.",
+    "pillars": [["Sin cuenta", "No hay nada en lo que registrarse ni ningún perfil en un servidor."], ["Sin rastreo", "Sin analítica, sin identificadores publicitarios, sin SDK de terceros."], ["En tu dispositivo", "Lecturas, diario, datos de nacimiento y planes se guardan localmente."], ["Totalmente gratis", "Sin suscripciones, sin compras dentro de la app, sin anuncios."]],
+    "craftTitle": "Hecha con cuidado.",
+    "craft": [["Seis idiomas", "Inglés, chino simplificado y tradicional, japonés, coreano y español, escritos para personas y no traducidos por máquina."], ["iPhone y iPad", "Diseños que se adaptan desde el iPhone más pequeño hasta el iPad más grande, en vertical y en horizontal."], ["Accesible", "Compatible con Tipo dinámico, VoiceOver, Reducir movimiento y modo oscuro."]],
+    "docsTitle": "Políticas y ayuda",
+    "closingTitle": "Una forma más tranquila de empezar el día.",
+    "closingBody": "Zhifou es gratis en el App Store para iPhone y iPad."
+  },
+  "privacy": [
+    {
+      "id": "summary",
+      "title": "De un vistazo",
+      "bullets": [
+        "Zhifou no tiene cuentas ni servidor. El desarrollador no recopila, recibe ni almacena tus datos personales.",
+        "Tus lecturas, diario, datos de nacimiento, planes y ajustes se guardan en tu dispositivo.",
+        "No hay analítica, publicidad ni rastreo de ningún tipo, ni compras dentro de la app.",
+        "Algunas funciones contactan con un servicio solo cuando las usas: Apple Maps para encontrar un lugar de nacimiento y un proveedor de IA solo si lo configuras y lo permites.",
+        "Puedes eliminar cualquier historial en la app en cualquier momento, y al eliminar la app se borra todo lo que guardaba."
+      ]
+    },
+    {
+      "id": "who",
+      "title": "1. Quiénes somos y qué cubre esta política",
+      "paragraphs": [
+        "Zhifou (\"la App\") la crea y publica Yusen Wang, desarrollador independiente (\"nosotros\"). Esta política se aplica a la App en iPhone y iPad, a sus widgets y a estas páginas web.",
+        "Somos responsables de cómo la App trata la información. Puedes escribirnos sobre privacidad en cualquier momento a wm88889@hotmail.com."
+      ]
+    },
+    {
+      "id": "information",
+      "title": "2. Información que maneja la App",
+      "paragraphs": [
+        "Para funcionar, la App conserva lo siguiente en tu dispositivo. Nada de ello se nos envía."
+      ],
+      "bullets": [
+        "Los datos de nacimiento que decidas introducir: fecha, hora opcional y lugar de nacimiento (nombre, coordenadas y zona horaria), usados para calcular tu signo, tu carta natal y tus pronósticos.",
+        "Tu actividad en la App: las lecturas de tarot y tiradas del I Ching que guardes, incluida cualquier pregunta que escribas; el historial de dados, moneda y ruleta; las consultas al Libro de las respuestas.",
+        "Tus planes: eventos y aniversarios que crees en el calendario de la App.",
+        "Preferencias: idioma, apariencia, el motor de lectura que usas y ajustes similares.",
+        "Si conectas un proveedor de IA: el proveedor, el modelo y el endpoint que elijas, y tu clave de API, que se guarda en el llavero de iOS.",
+        "Si permites el acceso al calendario: los eventos de los calendarios de tu dispositivo, que se leen para mostrarlos y que la App no copia ni almacena."
+      ]
+    },
+    {
+      "id": "use",
+      "title": "3. Cómo se usa la información",
+      "paragraphs": [
+        "La información se usa solo para ofrecer las funciones que utilizas: calcular cartas y horóscopos, mostrar tus lecturas e historial, mostrar tu calendario y personalizar la perspectiva del día. No la usamos para publicidad, elaboración de perfiles, analítica ni ningún fin ajeno a la App, y nunca la vendemos."
+      ]
+    },
+    {
+      "id": "permissions",
+      "title": "4. Permisos del sistema",
+      "bullets": [
+        "Calendarios (opcional): si concedes acceso completo al calendario, la App lee los eventos de los calendarios de tu dispositivo para mostrarlos junto al calendario lunar. Los eventos se procesan solo en tu dispositivo. Puedes cambiarlo en cualquier momento en Ajustes > Privacidad y seguridad > Calendarios.",
+        "Movimiento: el gesto de agitar para lanzar lee los sensores de movimiento mientras está abierta una pantalla de dados, moneda o ruleta. Los datos de movimiento no se guardan ni se envían a ninguna parte, y no se requiere permiso.",
+        "La App no usa tu ubicación, contactos, fotos, micrófono, cámara, datos de salud ni identificador publicitario."
+      ]
+    },
+    {
+      "id": "services",
+      "title": "5. Servicios con los que se comunica la App",
+      "paragraphs": [
+        "La mayor parte de Zhifou funciona sin conexión a la red. Los datos salen de tu dispositivo solo en estos casos, siempre iniciados por ti:"
+      ],
+      "bullets": [
+        "Búsqueda del lugar de nacimiento: cuando escribes un lugar en Datos de nacimiento, el texto se envía al servicio MapKit de Apple para sugerir lugares y sus coordenadas. Se aplica la Política de privacidad de Apple. Nosotros no recibimos esta información.",
+        "Apple Intelligence: si lo eliges como motor de lectura, las interpretaciones las genera el modelo de Apple en el dispositivo. Según el diseño de Apple, este procesamiento permanece en tu dispositivo.",
+        "Tu proveedor de IA: si añades una clave de API y eliges un proveedor (por ejemplo OpenAI, Anthropic, Google, DeepSeek, Alibaba Cloud, Moonshot, Zhipu, MiniMax, SiliconFlow o un endpoint personalizado), la App te pide permiso antes de la primera solicitud a ese proveedor. Después, cuando pides una interpretación con IA, la App envía directamente desde tu dispositivo a ese proveedor: tu pregunta, si la escribiste; las cartas, el hexagrama, el horóscopo o la perspectiva que aparecen en pantalla; y, en las lecturas de la carta natal, tu signo y las posiciones de tu carta. Tu diario, tu calendario, el nombre de tu lugar de nacimiento y tu clave de API nunca se incluyen en una lectura. El proveedor trata la solicitud según sus propias condiciones y política de privacidad y puede estar situado en otro país. Puedes retirar el permiso en cualquier momento en Ajustes > Lector de IA.",
+        "Compartir: cuando usas el botón Compartir, el contenido que eliges pasa a la hoja de compartir de iOS y a la app o persona que selecciones."
+      ]
+    },
+    {
+      "id": "storage",
+      "title": "6. Dónde se guardan los datos y cómo se protegen",
+      "paragraphs": [
+        "Los datos se guardan en el almacenamiento privado de la App en tu dispositivo y en un grupo de apps compartido solo con los widgets de Zhifou. Están protegidos por la protección de datos de iOS y el código de tu dispositivo. Las claves de API se guardan en el llavero de iOS.",
+        "Si usas la copia de seguridad de iCloud o haces una copia de tu dispositivo en un ordenador, los datos de la App se incluyen en esa copia según las condiciones de Apple, como ocurre con cualquier app. La App no tiene sincronización en la nube y nosotros no tenemos ninguna copia de tus datos."
+      ]
+    },
+    {
+      "id": "retention",
+      "title": "7. Cuánto tiempo se conservan los datos",
+      "paragraphs": [
+        "Los datos permanecen en tu dispositivo hasta que los eliminas. Puedes eliminar lecturas, tiradas e historial de herramientas uno a uno, o borrar un historial completo, desde la App. Al eliminar la App se borran todos sus datos del dispositivo, salvo en las copias de seguridad que conserves. Como nunca recibimos tus datos, no tenemos nada que conservar ni que eliminar."
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "8. Tus opciones y derechos",
+      "bullets": [
+        "Usar la App sin introducir datos de nacimiento; las funciones basadas en el signo siguen funcionando.",
+        "Eliminar registros en la App, o eliminar la App para borrarlo todo.",
+        "Activar o desactivar el acceso al calendario en los Ajustes de iOS.",
+        "Retirar el permiso de IA o eliminar tu clave de API en Ajustes > Lector de IA.",
+        "Según dónde vivas, puedes tener derecho a acceder, rectificar, suprimir o portar datos personales, a oponerte a su tratamiento o limitarlo, y a reclamar ante una autoridad de protección de datos. Como no tenemos datos personales de los usuarios de la App, estas solicitudes se cumplen con los controles anteriores; con gusto te ayudaremos con cualquier pregunta enviada a wm88889@hotmail.com."
+      ]
+    },
+    {
+      "id": "regions",
+      "title": "9. Información adicional para regiones concretas",
+      "bullets": [
+        "Estados Unidos, incluidos California y otros estados con leyes de privacidad: no vendemos ni compartimos información personal, no la usamos para publicidad dirigida y no recopilamos información personal sensible. No te discriminaremos por ejercer ningún derecho de privacidad.",
+        "Reino Unido, Suiza y leyes similares: el procesamiento en el dispositivo sirve para ofrecerte la App que solicitaste; los datos enviados a un proveedor de IA se envían con tu consentimiento, que puedes retirar. Puedes presentar una reclamación ante tu autoridad de protección de datos, como la Information Commissioner's Office.",
+        "Japón (APPI): no obtenemos información personal. Los datos que decidas enviar a un proveedor de IA fuera de Japón se facilitan siguiendo tus indicaciones; consulta la política de ese proveedor sobre su país y sus garantías.",
+        "República de Corea (PIPA): los elementos tratados son los de la sección 2, con los fines de la sección 3, y se conservan en tu dispositivo hasta que los eliminas (sección 7). No hay cesión a terceros ni encargo de tratamiento por nuestra parte. Los datos se transfieren al extranjero solo al proveedor de IA que elijas, en el momento en que pides una interpretación y solo con tu consentimiento; puedes negarte sin perder ninguna otra función. El responsable de privacidad es Yusen Wang (wm88889@hotmail.com).",
+        "Taiwán, Hong Kong, Macao, Singapur y Malasia: no recopilamos datos personales; puedes enviar solicitudes y preguntas a la dirección de contacto.",
+        "Canadá, Australia, Nueva Zelanda y América Latina, incluidos México, Argentina, Colombia y Chile: puedes contactarnos con cualquier pregunta sobre privacidad y reclamar ante la autoridad de protección de datos correspondiente.",
+        "Procuramos responder a cada solicitud de privacidad en un plazo de 30 días, o antes si la ley local lo exige."
+      ]
+    },
+    {
+      "id": "children",
+      "title": "10. Menores",
+      "paragraphs": [
+        "La App no está dirigida a menores de 13 años, o de la edad mínima exigida en su país. Como la App no recopila datos personales, no recopilamos a sabiendas información de menores. Los padres pueden gestionar el acceso con Tiempo de uso y las clasificaciones por edad del App Store."
+      ]
+    },
+    {
+      "id": "website",
+      "title": "11. Estas páginas web",
+      "paragraphs": [
+        "Estas páginas son documentos estáticos alojados en GitHub Pages. No usan cookies, formularios, publicidad ni analítica. GitHub puede tratar información técnica, como tu dirección IP, para servir las páginas y mantenerlas seguras, conforme a su propia declaración de privacidad.",
+        "Si nos escribes un correo, usamos tu mensaje y tu dirección solo para responderte, y eliminamos la correspondencia cuando ya no es necesaria."
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "12. Cambios en esta política",
+      "paragraphs": [
+        "Si cambia la forma en que la App trata la información, actualizaremos esta política antes de que el cambio entre en vigor y modificaremos la fecha de la parte superior. Los cambios importantes también se indicarán en las notas de versión de la App. Todas las versiones anteriores siguen visibles en el historial público de cambios."
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "13. Contacto",
+      "paragraphs": [
+        "Yusen Wang, desarrollador de Zhifou. Correo: wm88889@hotmail.com"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": "agreement",
+      "title": "1. Acuerdo",
+      "paragraphs": [
+        "Estas Condiciones de uso (\"Condiciones\") son un acuerdo entre tú y Yusen Wang (\"nosotros\"), desarrollador de Zhifou (\"la App\"). Al descargar o usar la App aceptas estas Condiciones, el Contrato de licencia de usuario final de aplicaciones con licencia de Apple (\"EULA de Apple\") y nuestra Política de privacidad. Si no estás de acuerdo, no uses la App."
+      ]
+    },
+    {
+      "id": "eligibility",
+      "title": "2. Quién puede usar la App",
+      "paragraphs": [
+        "Puedes usar la App si tienes capacidad para celebrar un contrato vinculante donde vives, o con el permiso de tu padre, madre o tutor, y de acuerdo con la clasificación por edad del App Store. La App no está pensada para menores de 13 años."
+      ]
+    },
+    {
+      "id": "license",
+      "title": "3. Tu licencia",
+      "paragraphs": [
+        "Te concedemos una licencia personal, no exclusiva, intransferible y revocable para usar la App en dispositivos Apple de tu propiedad o bajo tu control, en la medida en que lo permitan la EULA de Apple y las Condiciones del servicio del App Store. No puedes copiar, modificar, distribuir, vender, alquilar, aplicar ingeniería inversa ni crear obras derivadas de la App, salvo que la ley lo permita expresamente."
+      ]
+    },
+    {
+      "id": "entertainment",
+      "title": "4. Para la reflexión y el entretenimiento",
+      "paragraphs": [
+        "El tarot, el I Ching, la astrología, el Libro de las respuestas y las demás herramientas de la App se ofrecen para la reflexión personal, la cultura y el entretenimiento. No predicen el futuro ni están validados científicamente.",
+        "Nada de la App constituye asesoramiento médico, de salud mental, legal, financiero, de inversión ni profesional de ningún otro tipo. No uses la App para tomar decisiones sobre tu salud, seguridad, dinero o asuntos legales, y no retrases la búsqueda de ayuda profesional por nada de lo que diga la App. Si estás en una crisis, contacta con los servicios de emergencia locales."
+      ]
+    },
+    {
+      "id": "accuracy",
+      "title": "5. Cálculos y contenido",
+      "paragraphs": [
+        "Las posiciones astronómicas, las fechas lunares, los términos solares y las horas de los eclipses se calculan en tu dispositivo con modelos consolidados y son precisos para un uso normal, aunque pueden diferir ligeramente de los almanaques oficiales. Las cartas dependen de los datos de nacimiento que introduzcas. Los textos interpretativos reflejan significados tradicionales y la escritura propia del desarrollador, y no son afirmaciones de hechos."
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "6. Interpretaciones opcionales con IA",
+      "bullets": [
+        "Las funciones de IA son opcionales. La App funciona por completo sin ellas.",
+        "Si conectas un proveedor de IA, usas tu propia cuenta y clave de API con ese proveedor. Eres responsable de cumplir sus condiciones, de los cargos que aplique y de mantener tu clave segura.",
+        "La App envía una solicitud solo después de que lo permitas, y solo con la información descrita en la Política de privacidad.",
+        "Los resultados de la IA se generan automáticamente, pueden ser inexactos, inapropiados o incoherentes y no representan nuestras opiniones. Trátalos como cualquier lectura: como un punto de partida para reflexionar, no como un consejo.",
+        "No somos responsables de los servicios de IA de terceros, de su disponibilidad ni de cómo tratan los datos que les envías."
+      ]
+    },
+    {
+      "id": "content",
+      "title": "7. Tu contenido",
+      "paragraphs": [
+        "Las preguntas, notas, eventos y demás contenido que crees te pertenecen y se quedan en tu dispositivo. Eres responsable de lo que introduces y compartes. Conserva tus propias copias de seguridad; no podemos recuperar datos eliminados de tu dispositivo."
+      ]
+    },
+    {
+      "id": "conduct",
+      "title": "8. Uso aceptable",
+      "bullets": [
+        "Usa la App solo de forma lícita y con fines personales y no comerciales.",
+        "No uses la App, ni el contenido generado con ella, para engañar, amenazar, acosar o explotar a nadie, incluido presentar las lecturas como predicciones garantizadas o asesoramiento profesional.",
+        "No interfieras en el funcionamiento ni en la seguridad de la App, ni intentes extraer de forma masiva su código fuente o sus bases de datos de contenido."
+      ]
+    },
+    {
+      "id": "free",
+      "title": "9. Precio",
+      "paragraphs": [
+        "La App es gratuita. No contiene compras dentro de la app, suscripciones ni publicidad. Si esto cambiara, el cambio se mostrará con claridad en la App y en el App Store antes de que se aplique ningún cargo, y se actualizarán estas Condiciones."
+      ]
+    },
+    {
+      "id": "ip",
+      "title": "10. Propiedad intelectual",
+      "paragraphs": [
+        "La App, su diseño, código, textos originales, iconos e ilustraciones son de nuestra propiedad y están protegidos por la ley. Las ilustraciones de las cartas del tarot corresponden a la baraja de 1909 de Pamela Colman Smith, que es de dominio público; la restauración y la presentación en la App son nuestras. El texto del I Ching se basa en una edición de dominio público. Los componentes de código abierto se usan conforme a sus licencias, que figuran en la App en Ajustes > Agradecimientos.",
+        "\"Rider-Waite\" y \"Rider\" son marcas comerciales de sus respectivos titulares. Zhifou no está afiliada, patrocinada ni respaldada por U.S. Games Systems, Inc., Apple ni ningún proveedor de IA mencionado en la App. Los demás nombres se usan solo para describir la compatibilidad."
+      ]
+    },
+    {
+      "id": "third-party",
+      "title": "11. Servicios de terceros",
+      "paragraphs": [
+        "La App puede funcionar con servicios gestionados por terceros, como Apple Maps, Apple Intelligence, la hoja de compartir de iOS y los proveedores de IA que elijas. Se aplican sus propias condiciones y políticas, y no somos responsables de ellos."
+      ]
+    },
+    {
+      "id": "availability",
+      "title": "12. Actualizaciones y disponibilidad",
+      "paragraphs": [
+        "Podemos actualizar, cambiar o interrumpir la App o cualquiera de sus funciones, y dejar de ofrecerla en algunos países. Puede ser necesario actualizar para seguir usando algunas funciones. La App no se ofrece en todas las regiones."
+      ]
+    },
+    {
+      "id": "warranty",
+      "title": "13. Exención de garantías",
+      "paragraphs": [
+        "En la máxima medida permitida por la ley, la App se ofrece \"tal cual\" y \"según disponibilidad\", sin garantías de ningún tipo, expresas o implícitas, incluidas las de idoneidad para un fin concreto, exactitud y no infracción. No garantizamos que la App funcione sin interrupciones ni errores, ni que ninguna lectura, cálculo o resultado de IA sea correcto o se cumpla."
+      ]
+    },
+    {
+      "id": "liability",
+      "title": "14. Limitación de responsabilidad",
+      "paragraphs": [
+        "En la máxima medida permitida por la ley, no somos responsables de daños indirectos, incidentales, especiales, consecuentes o punitivos, ni de la pérdida de datos, beneficios o reputación, derivados de la App, de servicios de terceros, de resultados de la IA o de las decisiones que tomes. Como la App es gratuita, nuestra responsabilidad total por todas las reclamaciones relacionadas con ella se limita a cincuenta dólares estadounidenses (50 USD).",
+        "Nada de estas Condiciones excluye ni limita la responsabilidad que no pueda excluirse o limitarse por ley, incluida la responsabilidad por muerte o lesiones personales causadas por negligencia o por fraude, ni tus derechos conforme a las leyes imperativas de protección del consumidor."
+      ]
+    },
+    {
+      "id": "termination",
+      "title": "15. Fin de estas Condiciones",
+      "paragraphs": [
+        "Puedes dejar de usar la App en cualquier momento eliminándola. Tu licencia termina automáticamente si incumples de forma grave estas Condiciones. Las secciones 4, 5, 10, 13, 14, 17 y 19 siguen aplicándose después de que terminen estas Condiciones."
+      ]
+    },
+    {
+      "id": "apple",
+      "title": "16. Condiciones de Apple",
+      "bullets": [
+        "Estas Condiciones son un acuerdo entre tú y nosotros, no con Apple. Apple no es responsable de la App ni de su contenido.",
+        "Apple no tiene ninguna obligación de prestar mantenimiento ni soporte para la App.",
+        "Si la App no cumple alguna garantía aplicable, puedes notificarlo a Apple, que te reembolsará el precio de compra, si lo hubiera; en la máxima medida permitida por la ley, Apple no tendrá ninguna otra obligación de garantía respecto a la App.",
+        "Nosotros, y no Apple, somos responsables de atender las reclamaciones relacionadas con la App, incluidas las de responsabilidad por productos, las de que la App no cumple requisitos legales o normativos y las de protección del consumidor, privacidad u otras similares.",
+        "Nosotros, y no Apple, somos responsables de investigar, defender, resolver y liquidar cualquier reclamación de un tercero según la cual la App o tu uso de ella infringe sus derechos de propiedad intelectual.",
+        "Declaras que no te encuentras en un país sujeto a embargo del Gobierno de los EE. UU. ni designado como país que \"apoya el terrorismo\", y que no figuras en ninguna lista de partes prohibidas o restringidas del Gobierno de los EE. UU.",
+        "Debes cumplir las condiciones de terceros aplicables cuando uses la App.",
+        "Apple y sus filiales son terceros beneficiarios de estas Condiciones y pueden hacerlas valer frente a ti."
+      ]
+    },
+    {
+      "id": "law",
+      "title": "17. Ley aplicable y controversias",
+      "paragraphs": [
+        "Te pedimos que nos contactes primero para intentar resolver cualquier inquietud de forma amistosa. Si eres consumidor, estas Condiciones se rigen por las leyes del país en el que residas habitualmente y puedes acudir a sus tribunales. En los demás casos se rigen por las leyes del lugar de residencia del desarrollador, sin tener en cuenta las normas de conflicto de leyes. Nada de lo aquí dispuesto elimina la protección de las leyes imperativas del lugar donde vives."
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "18. Cambios en estas Condiciones",
+      "paragraphs": [
+        "Podemos actualizar estas Condiciones. Cambiaremos la fecha de la parte superior y, en el caso de cambios importantes, avisaremos en la App o en sus notas de versión antes de que entren en vigor. Si sigues usando la App después, aceptas las Condiciones actualizadas. Todas las versiones anteriores siguen visibles en el historial público de cambios."
+      ]
+    },
+    {
+      "id": "general",
+      "title": "19. Disposiciones generales",
+      "paragraphs": [
+        "Si alguna parte de estas Condiciones se considera inaplicable, el resto sigue en vigor. Que no hagamos valer una disposición no supone renunciar a ella. No puedes ceder estas Condiciones; nosotros podemos cederlas a un sucesor de la App que se comprometa a respetarlas. Estas Condiciones, la EULA de Apple y la Política de privacidad constituyen el acuerdo completo sobre la App. Si estas Condiciones y la EULA de Apple entran en conflicto, prevalecen estas Condiciones en la medida en que lo permitan las normas de Apple. Las traducciones se ofrecen por comodidad; si hay diferencias, prevalece la versión en inglés salvo que la ley de tu lugar de residencia disponga otra cosa."
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "20. Contacto",
+      "paragraphs": [
+        "Yusen Wang, desarrollador de Zhifou. Correo: wm88889@hotmail.com"
+      ]
+    }
+  ],
+  "support": [
+    {
+      "title": "Contacta con el desarrollador",
+      "paragraphs": [
+        "Zhifou la hace un único desarrollador independiente, Yusen Wang. Escribe en cualquiera de los seis idiomas de la App sobre un error, una pregunta, una función que te gustaría o una traducción que podría mejorar.",
+        "Si nos cuentas un problema, ayuda incluir el modelo de tu dispositivo, la versión de iOS o iPadOS, la versión de la App (Ajustes > Acerca de) y lo que hiciste justo antes. Por favor, no envíes tu clave de API de IA."
+      ]
+    },
+    {
+      "title": "¿Zhifou es realmente gratis?",
+      "paragraphs": ["Sí. Todas las funciones son gratuitas, sin suscripciones, compras dentro de la app ni publicidad. Si usas tu propio proveedor de IA, ese proveedor puede cobrarte por su servicio según sus propias condiciones."]
+    },
+    {
+      "title": "¿Necesito una cuenta o conexión a internet?",
+      "paragraphs": ["No necesitas cuenta. El tarot, el I Ching, los horóscopos, las cartas natales y el calendario funcionan sin conexión. La conexión solo se usa para buscar el lugar de nacimiento y, si lo configuras, para un proveedor de IA."]
+    },
+    {
+      "title": "¿Por qué mi horóscopo o mi carta se ven distintos que en otra app?",
+      "paragraphs": ["Zhifou calcula el cielo a partir de tus datos de nacimiento exactos. Comprueba que la hora, la zona horaria y el lugar sean correctos en Ajustes > Datos de nacimiento. Si no conoces tu hora de nacimiento, las casas y el Ascendente no pueden calcularse con precisión y Zhifou usa una carta solar."]
+    },
+    {
+      "title": "¿Cómo configuro las interpretaciones con IA?",
+      "paragraphs": ["Ve a Ajustes > Lector de IA. Las lecturas integradas no necesitan nada. Apple Intelligence funciona en dispositivos compatibles cuando está activado en los Ajustes de iOS. Para usar otro proveedor, elígelo, pega la clave de API obtenida en su sitio web y prueba la conexión. Zhifou te pedirá permiso antes de enviar la primera lectura."]
+    },
+    {
+      "title": "¿Cómo elimino mi historial?",
+      "paragraphs": ["Desliza hacia la izquierda sobre cualquier lectura, tirada o resultado para eliminarlo, o usa Eliminar todo en el Diario y Borrar todo en el historial de cada herramienta. Al eliminar la App se borran todos sus datos de tu dispositivo."]
+    },
+    {
+      "title": "¿Zhifou hace copia de seguridad o sincroniza mis datos?",
+      "paragraphs": ["Tus datos se incluyen en la copia de seguridad de iCloud o del ordenador de tu dispositivo, así que vuelven cuando restauras esa copia en un dispositivo nuevo. Zhifou no tiene sincronización propia en la nube y el desarrollador no tiene ninguna copia de tus datos."]
+    },
+    {
+      "title": "¿Puede Zhifou predecir el futuro?",
+      "paragraphs": ["No. Zhifou es para la reflexión y el entretenimiento. Las lecturas no son predicciones ni asesoramiento profesional de ningún tipo. Para asuntos de salud, legales, económicos o emocionales, consulta a un profesional cualificado."]
+    },
+    {
+      "title": "Agitar para lanzar no responde",
+      "paragraphs": ["Agitar funciona mientras la pantalla de dados, moneda o ruleta está abierta y en primer plano. Da una sacudida corta y firme en lugar de una larga, y espera un momento entre lanzamientos. Siempre puedes tocar el botón."]
+    },
+    {
+      "title": "Políticas",
+      "paragraphs": ["El contrato de licencia estándar de Apple para las apps del App Store."]
+    }
+  ]
+}
